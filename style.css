@@ -1,0 +1,115 @@
+
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 100px;
+    background: rgba(255, 255, 255, 1);
+    margin: auto;
+}
+.smallnav{
+    display: none;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background: rgba(255, 255, 255, 1);
+    margin: auto;
+}
+.nav-links{
+    display: flex;
+    list-style: none;
+}
+.nav-links li{
+    margin: 0 15px;
+}
+.nav-links a{
+    text-decoration: none;
+    color: black;
+}
+.banner{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.bannerContent{
+    width: 50%;
+    text-align: left;
+}
+.bannerContent button{
+    padding: 1rem 2rem;
+    border-radius: 20px;
+    border: none;
+    background: rgba(224, 44, 109, 1);
+    color: white;
+    font-size: 1rem;
+}
+.img{
+    background-image: url('./images/Circle\ design.svg');
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+.logos{
+    display: flex;
+    justify-content: center    ;
+    align-items: center;
+    gap: 50px;
+    padding: 40px 0;
+    box-sizing: border-box;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    border-left: none;
+    border-right: none;
+    width: 80%  ;
+    margin: 50px auto;
+}
+
+
+
+
+
+
+
+
+
+
+@media screen and (max-width: 768px) {
+    .navbar{
+        display: none;
+    }
+    .smallnav{
+        display: flex;
+    }
+    .banner{
+        flex-direction: column-reverse;
+        gap: 20px;
+    }
+    .img{
+        width:60%;
+        text-align: center;
+        /* margin-top: 20px;    */
+    }
+    .img img{
+        width: 100%;
+        margin-top: 10px;
+    }
+    .bannerContent{
+        width: 90%;
+        text-align: center;
+    }
+    .logos{
+        width: 90%;
+        flex-wrap: wrap;
+        gap: 15px;
+        align-items: center;
+        justify-content: center;
+        padding-left: 11px;
+    }
+    .logoItem img{
+        width: 60%;
+    }
+}
