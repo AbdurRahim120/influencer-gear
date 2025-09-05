@@ -4,6 +4,10 @@ body {
     margin: 0;
     padding: 0;
 }
+header{
+    max-width: 1440px;
+    margin: auto;
+}
 .navbar{
     display: flex;
     justify-content: space-between;
@@ -11,6 +15,7 @@ body {
     padding: 20px 100px;
     background: rgba(255, 255, 255, 1);
     margin: auto;
+    max-width: 1440px;
 }
 .smallnav{
     display: none;
@@ -128,14 +133,22 @@ main{
 }
 .productContent h1{
     font-size: 2rem;
+    margin: 0;
 }
 
-
-
-
-
-
-
+.footerContent{
+    background: rgba(10, 8, 38, 1);
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    /* margin-top: 50px; */
+}
+.social{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
 
 
 
@@ -179,5 +192,14 @@ main{
     }
     .cards{
         grid-template-columns: 1fr;
+    }
+    .product{
+        flex-direction: column-reverse;
+        padding: 20px;
+        gap: 30px;
+    }
+    .productImg, .productContent{
+        width: 90%;
+        text-align: center;
     }
 }
