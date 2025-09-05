@@ -54,6 +54,10 @@ body {
     background-size: cover;
 
 }
+main{
+    max-width: 1440px;
+    margin: 0 auto;
+}
 .logos{
     display: flex;
     justify-content: center    ;
@@ -66,6 +70,64 @@ body {
     border-right: none;
     width: 80%  ;
     margin: 50px auto;
+}
+.allCard{
+    padding: 0px 100px;
+}
+.cardtitle{
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 50px;
+}
+.cards{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+.cards img{
+    width: 100%;
+}
+.cards h2,h3{
+    margin: 5px 0;
+}
+.cards button{
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: none;
+    background: rgba(224, 44, 109, 1);
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+}
+.product{
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+
+    align-items: center;
+    padding: 70px 100px;
+}
+.productImg{
+    width: 40%;
+}
+.productImg img{
+    width: 100%;
+}
+.productContent{
+    width: 45%;
+
+}
+.productContent button{
+    padding: 1rem 2rem;
+    border-radius: 20px;
+    border: none;
+    background: rgba(224, 44, 109, 1);
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+}
+.productContent h1{
+    font-size: 2rem;
 }
 
 
@@ -111,5 +173,11 @@ body {
     }
     .logoItem img{
         width: 60%;
+    }
+    .allCard{
+        padding: 40px;
+    }
+    .cards{
+        grid-template-columns: 1fr;
     }
 }
